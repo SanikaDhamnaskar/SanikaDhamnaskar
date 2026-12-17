@@ -12,7 +12,7 @@
   <a href="https://github.com/SanikaDhamnaskar" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-</p>
+</p>  
 
 ### 🧑‍💻 About Me
 Software Engineer with 4+ years of overall professional IT experience, including organizational project 
@@ -89,15 +89,10 @@ Duplicate File Cleaner & Process Logger (Python, OS Module, Hashlib, psutil, Sch
     activity logging and task monitoring
 
 <!-- Add links to your completed projects here -->
-
-## 🎯 Career Interests
-
-- Python Developer
-- Data Analyst
-- Data Engineer
-- Backend Developer
+<br>
 
 
+Thanks for stopping by — feel free to connect! ✨
 
 ---
 
