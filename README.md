@@ -1,6 +1,19 @@
 # Hi, I'm Sanika Dhamnaskar 👋
 
-### Data Analyst | Python Developer | SQL | Power BI | Java
+###  Software Developer| Python | Data Analyst | Java
+
+<p align="left">
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 
 Welcome to my GitHub profile!
 
@@ -17,31 +30,8 @@ I'm passionate about learning new technologies, solving real-world problems and 
 - Experience in application support and troubleshooting.
 - Currently developing skills in Python, SQL and Data Analytics.
 
-## 🛠️ Technical Skills
+## 🤝 Connect With Me
 
-**Programming Languages**
-- Python
-- Java
-- C
-- C++
-
-**Data Analytics**
-- SQL
-- Power BI
-- Data Analysis
-- Excel
-
-**Backend Development**
-- Spring Boot
-- REST APIs
-- FastAPI (Learning)
-
-**Tools & Technologies**
-- Git
-- GitHub
-- IntelliJ IDEA
-- TIBCO WebFOCUS
-- TIBCO BusinessWorks
 
 ## 📂 My Projects
 
