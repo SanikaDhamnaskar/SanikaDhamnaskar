@@ -1,6 +1,6 @@
 # Hi, I'm Sanika  👋
 
-###  Software Developer| Python | Data Analyst | Java
+###  Software Engineer| Python | Data Analyst | Java
 
 <p align="left">
   <a href="mailto:sanikadhamnaskar15@gmail.com">
@@ -14,21 +14,12 @@
   </a>
 </p>
 
-
-Welcome to my GitHub profile!
-
-I'm an IT professional with **4+ years of experience** in the IT industry, currently working as a Data Analyst at HCLTech.
-
-I have experience in TIBCO WebFOCUS and TIBCO BW support, and I'm expanding my technical skills in Python, SQL, Data Analytics, Data Engineering and Java development.
-
+### 🧑‍💻 About Me
+Software Engineer with 4+ years of overall professional IT experience, including organizational project 
+work involving Python, SQL, data processing, REST API development, and enterprise reporting. Experienced in building 
+Python scripts for data extraction, validation, transformation, and automation; developing REST API endpoints with 
+FastAPI; and working with relational databases and Pandas. 
 I'm passionate about learning new technologies, solving real-world problems and building practical projects.
-
-## 💼 Professional Experience
-
-- 4+ years of IT industry experience.
-- Experience with TIBCO WebFOCUS and TIBCO BW support.
-- Experience in application support and troubleshooting.
-- Currently developing skills in Python, SQL and Data Analytics.
 
 ## 🛠️ Tech Stack & Tools
 
@@ -62,29 +53,42 @@ I'm passionate about learning new technologies, solving real-world problems and 
 
 <p>   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>   <img src="https://img.shields.io/badge/TIBCO-005A9C?style=for-the-badge"/> </p>
 
+### AI Exposure
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat)
+## 💼 Professional Experience
+Software Engineer - HCLTech
+- developed Python components using Pandas and NumPy to extract, clean, validate, and transform structured 
+  data for reporting and downstream analysis. 
+- Created and maintained SQL queries using joins, filters, and aggregations to retrieve and prepare relational 
+  data for business reporting and application workflows. 
+- Developed REST API endpoints using Python FastAPI to expose data-processing functionality and support data 
+  exchange between application components. 
 
+Software Engineer - Cloud Software Group
+- Built Python scripts for data extraction, transformation, validation, and recurring automation in enterprise 
+  reporting workflows. 
+- Developed SQL queries to extract, join, filter, and aggregate data from relational databases for reporting and 
+  analysis.  
+- Applied input validation and exception-handling practices to improve the reliability of data processing and API 
+  integrations. 
+- Integrated SQL-based datasets with WebFOCUS and Power BI dashboards for KPI, operational, and performance 
+  reporting. 
 
 ## 📂 My Projects
+House Price Prediction API (Python, FastAPI, Scikit-learn, Pydantic) 
+  - Developed a REST API to serve predictions from a trained RandomForestRegressor model; implemented 
+    validated request/response schemas, a health-check endpoint, and interactive Swagger documentation. 
 
-Here are some areas I'm working on:
+Automated Backup & File Monitoring System (Python, Hashlib, Shutil, Schedule) 
+  - Built a checksum (MD5)-based file comparison system to detect new/modified files and sync data directories, with 
+    a CLI utility for scheduled backup and real-time reporting. 
 
-- Python Programming and Automation
-- Data Analysis using Python and Pandas
-- SQL Database Projects
-- Power BI Dashboard Development
-- Java and Spring Boot REST APIs
-- Data Engineering Projects
+Duplicate File Cleaner & Process Logger (Python, OS Module, Hashlib, psutil, Schedule) 
+  - Built scheduled utilities for duplicate-file detection with timestamped logging, and a CLI tool for periodic system
+    activity logging and task monitoring
 
 <!-- Add links to your completed projects here -->
-
-## 📚 Currently Learning
-
-- Advanced Python
-- Pandas and NumPy
-- SQL and PostgreSQL
-- Data Engineering fundamentals
-- FastAPI and REST API development
-- Data Visualization
 
 ## 🎯 Career Interests
 
@@ -93,11 +97,7 @@ Here are some areas I'm working on:
 - Data Engineer
 - Backend Developer
 
-## 🤝 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/)
-- GitHub: [My GitHub Profile](https://github.com/)
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and projects.
